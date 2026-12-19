@@ -420,6 +420,28 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
 @media(max-width:880px){.lab{grid-template-columns:1fr 42%}.sample-files div{font-size:.9rem}.sample-files b{font-size:.85rem}.walk,.record-view{padding:1.45rem}.demo-title{margin-bottom:1.4rem}}
 @media(max-width:730px){.lab{display:block;border-radius:18px}.workbench{max-width:520px}.demo-title{gap:.45rem;margin-bottom:.85rem}.walk,.record-view{padding:clamp(1.15rem,5vw,2rem)}.walkhead{margin-bottom:1.2rem}.walk h2{font-size:1.7rem}.record-view{padding-block:1.85rem}.lab-foot a{display:block}.walk select{font-size:1rem}.demo-title p:not(.kicker){font-size:1rem}.demo-title h1{font-size:clamp(2.15rem,8.6vw,3rem)}}
 
+:root{--blue:#006d59;--ink:#0b322e;--text:#395852}
+html{scroll-padding-top:calc(var(--bar) + 12px)}
+html.hasDialog{overflow:hidden}
+button,a,summary,select,input,textarea{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #ac4e19;outline-offset:3px}
+#hamburger,#copy,.dismiss,#restart,#erase{min-height:44px;min-width:44px}
+.btn{padding-block:.7rem}
+footer .wrap a,.topics a,.reading a,.controls>a,.lab-foot a{min-height:44px;display:inline-flex;align-items:center}
+summary{min-height:54px}
+.components li{overflow-wrap:normal}
+@media(max-width:1040px){nav.visible{overflow:auto;max-height:calc(100vh - var(--bar) - 14px)}nav.visible a{min-height:46px}}
+@media(max-width:700px){input,textarea,select{font-size:16px!important}.section{padding-block:3.45rem}.faqs summary{padding-block:1rem}.lab,.record-view,.walk,article,.layout,.compact-nav,.workbench{min-width:0}}
+select{-webkit-appearance:none;appearance:none}.docs-bar .controls{gap:0}.docs-bar .controls>a+a{margin-left:1rem}.tiny-action .i{margin-right:.5rem}
+@media(max-width:390px){.docs-bar .controls>a+a{margin-left:.6rem}}
+
+.chooseDemo{display:inline-grid;grid-template-columns:1fr 1fr;gap:4px;border:1px solid #bfdbd2;background:#fff;border-radius:15px;padding:5px;margin-bottom:1.35rem}
+.chooseDemo a{display:flex;align-items:center;justify-content:center;color:#005947;font-weight:700;font-size:.95rem;min-height:45px;border-radius:10px;padding:0 16px}
+.chooseDemo a svg{margin-right:.5rem}.chooseDemo [aria-current]{color:white;background:#006754}
+.demo-title a{color:var(--blue);text-decoration:underline;text-underline-offset:3px}
+.walk .text-btn,.walk select,.walk .choice{min-height:46px}.workbench button:focus-visible{outline:3px solid #a84925}
+@media(max-width:550px){.chooseDemo{width:100%}.chooseDemo a{font-size:.87rem;padding:0 .25rem}.chooseDemo .i{display:none}.lab-foot{align-items:flex-start}.lab-foot a{min-height:44px}.record-view{display:block}.sample-files>div{flex-wrap:wrap}.walk label,.walk select{max-width:100%}}
+
 </style>
 </head>
 <body>
@@ -454,10 +476,11 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
 
 <main id="top">
  <div class="wrap workbench">
-  <div class="demo-title">
+  <div class="chooseDemo"><a href="index.html#overview"><svg class="i" aria-hidden="true"><use href="#dots"/></svg>Six-file sample</a><a href="#walkthrough" aria-current="page">K7 walkthrough</a></div>
+  <div class="demo-title" id="walkthrough">
    <div><p class="kicker">Company Edition 0.50 · Guided demo</p>
    <h1>Update a sample record</h1>
-   <p>Move a fictional team from Office 12 to Office 15. Practise matching files and choosing what to share.</p></div>
+   <p>Match the files, move the team from Office 12 to Office 15 and choose what to share. To add a new entry, try the <a href="index.html#overview">six-file sample</a>.</p></div>
    <button id="restart" class="tiny-action"><svg class="i" aria-hidden="true"><use href="#refresh"/></svg>Reset demo</button>
   </div>
   <noscript><p>Enable JavaScript for this exercise or <a href="docs.html#updates">read the written walkthrough</a>.</p></noscript>

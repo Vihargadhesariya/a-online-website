@@ -380,6 +380,27 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
 .file-table thead{background:#edf8f3;color:#0c5646}
 @media(max-width:540px){.file-table th,.file-table td{padding:.65rem .4rem;font-size:.94rem}.file-table th{min-width:6.5rem}}
 
+:root{--blue:#006d59;--ink:#0b322e;--text:#395852}
+html{scroll-padding-top:calc(var(--bar) + 12px)}
+html.hasDialog{overflow:hidden}
+button,a,summary,select,input,textarea{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid #ac4e19;outline-offset:3px}
+#hamburger,#copy,.dismiss,#restart,#erase{min-height:44px;min-width:44px}
+.btn{padding-block:.7rem}
+footer .wrap a,.topics a,.reading a,.controls>a,.lab-foot a{min-height:44px;display:inline-flex;align-items:center}
+summary{min-height:54px}
+.components li{overflow-wrap:normal}
+@media(max-width:1040px){nav.visible{overflow:auto;max-height:calc(100vh - var(--bar) - 14px)}nav.visible a{min-height:46px}}
+@media(max-width:700px){input,textarea,select{font-size:16px!important}.section{padding-block:3.45rem}.faqs summary{padding-block:1rem}.lab,.record-view,.walk,article,.layout,.compact-nav,.workbench{min-width:0}}
+select{-webkit-appearance:none;appearance:none}.docs-bar .controls{gap:0}.docs-bar .controls>a+a{margin-left:1rem}.tiny-action .i{margin-right:.5rem}
+@media(max-width:390px){.docs-bar .controls>a+a{margin-left:.6rem}}
+
+.topics{overflow-y:auto}.topics>a{display:flex;align-items:center;padding-block:.36rem}.layout .topics a[hidden]{display:none!important}
+article{scroll-margin-top:1rem}.compact-nav select{min-height:48px}
+article p,article td,article a,article li,article code{overflow-wrap:anywhere}
+@media(max-width:900px){.doc-hero .spiral{opacity:.08}.doc-hero{padding-block:2.35rem}}
+@media(max-width:570px){.docs-bar .controls a,.docs-bar .wordmark{min-height:44px}.doc-hero p:not(.kicker){font-size:1rem}.file-table{table-layout:fixed;width:100%}.file-table th{width:33%}.file-table td,.file-table th{overflow-wrap:anywhere}.parts-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 </style>
 </head>
 <body>
@@ -416,7 +437,7 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
   <div class="wrap">
    <p class="kicker">Company Edition 0.50</p>
    <h1 >User guide</h1>
-   <p >Download K7, connect a database or learn to open and update your own record.</p>
+   <p >Start with the six-file demo, set up K7 or learn how to open and update a record.</p>
    <div class="find" role="search">
     <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
     <input type="search" id="search" autocomplete="off" placeholder="Search the guide" aria-label="Search the guide" maxlength="100">
@@ -427,17 +448,17 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
  <div class="wrap layout">
   <aside>
    <p class="kicker">In this guide</p>
-   <div class="topics"><a href="#start"><span >Start here</span></a><a href="#download"><span >Download K7</span></a><a href="#company"><span >Company setup</span></a><a href="#customer"><span >First setup</span></a><a href="#files"><span >File guide</span></a><a href="#updates"><span >Open and update</span></a><a href="#attachments"><span >Attachments and review</span></a><a href="#safety"><span >Privacy and limits</span></a><a href="#database"><span >Database setup</span></a><a href="#trial"><span >Local walkthrough</span></a><a href="#integration"><span >App integration</span></a><a href="#help"><span >Troubleshooting</span></a></div>
+   <div class="topics"><a href="#start"><span >Start here</span></a><a href="#six"><span>Six-file demo</span></a><a href="#download"><span >Download K7</span></a><a href="#company"><span >Company setup</span></a><a href="#customer"><span >First setup</span></a><a href="#files"><span >File guide</span></a><a href="#updates"><span >Open and update</span></a><a href="#attachments"><span >Attachments and review</span></a><a href="#safety"><span >Privacy and limits</span></a><a href="#database"><span >Database setup</span></a><a href="#trial"><span >Local walkthrough</span></a><a href="#integration"><span >App integration</span></a><a href="#help"><span >Troubleshooting</span></a></div>
    <div class="utility"><a href="demo.html"><svg class="i" aria-hidden="true"><use href="#play"/></svg><span >Try the demo</span></a>
    <button id="print"><svg class="i" viewBox="0 0 24 24"><path d="M6 9V3h12v6m-12 8H3V9h18v8h-3M6 14h12v7H6z"/></svg><span >Print guide</span></button></div>
   </aside>
   <div class="articles">
-   <div class="compact-nav select"><select id="picker" aria-label="Choose a topic"><option value="">Choose a topic</option><option value="#start">Start here</option><option value="#download">Download K7</option><option value="#company">Company setup</option><option value="#customer">First setup</option><option value="#files">File guide</option><option value="#updates">Open and update</option><option value="#attachments">Attachments and review</option><option value="#safety">Privacy and limits</option><option value="#database">Database setup</option><option value="#trial">Local walkthrough</option><option value="#integration">App integration</option><option value="#help">Troubleshooting</option></select><svg class="i" aria-hidden="true"><use href="#down"/></svg></div>
+   <div class="compact-nav select"><select id="picker" aria-label="Choose a topic"><option value="">Choose a topic</option><option value="#start">Start here</option><option value="#six">Six-file demo</option><option value="#download">Download K7</option><option value="#company">Company setup</option><option value="#customer">First setup</option><option value="#files">File guide</option><option value="#updates">Open and update</option><option value="#attachments">Attachments and review</option><option value="#safety">Privacy and limits</option><option value="#database">Database setup</option><option value="#trial">Local walkthrough</option><option value="#integration">App integration</option><option value="#help">Troubleshooting</option></select><svg class="i" aria-hidden="true"><use href="#down"/></svg></div>
    <p id="result-count" role="status" hidden></p>
    <div class="nothing" hidden><h2 >No matching topics</h2><p >Try a file extension such as .vdb or a shorter word.</p><button id="reset-filter"><span >Show all topics</span></button></div>
-   <article id="start"><h2 >Start here</h2><p >Company Edition 0.50 pairs a private set of six parts with a database file held by your company. Both must belong to the same account and revision. You can keep the six parts together in one file.</p>
+   <article id="start"><h2 >Start here</h2><p >Standard K7 Company Edition 0.50 pairs a private set of six parts with a database file held by your company. Both must belong to the same account and revision. You can keep the six parts together in one file.</p>
 <h3 >Where your data goes</h3>
-<ul><li >On this website, use the guided demo or the shorter pairing exercise. Both use sample files. You can practise without an account, a PIN or any uploads.</li>
+<ul><li >On this website, try the <a href="#six">six-file demo</a> or the standard K7 walkthrough. Both use sample records. You can practise without an account, a PIN or any uploads.</li>
 <li >On your device, open the verified personal page. Keep your private parts, PIN, component order and symbols under your control.</li>
 <li >At the company, an authorised operator links the database share to the existing account. The company should confirm the correct account and revision before accepting a replacement.</li>
 </ul>
@@ -449,6 +470,20 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
 <div class="notice">The demo uses fictional labels. It cannot open your files, create an account, contact your company or activate K7.</div>
 <h3 >Choose your role</h3>
 <p >If you manage an installation, start with <a href="#download">Download K7</a>. To connect an existing app, choose a <a href="#database">database</a> before registering accounts. If your company gave you a personal page, go to <a href="#customer">First setup</a>. For an existing record, see <a href="#updates">Open and update</a>.</p>
+</article><article id="six"><h2>Six files and one database</h2>
+<p>The customer keeps the private files. The company keeps one matching <code>.vdb</code> share for the account in its database. Glass activates the company application. It does not replace any customer file.</p>
+<h3>Try the six-file demo</h3>
+<ul class="parts-list"><li>PAPA</li><li>JALJO</li><li>KRISHNA</li><li>LITITI</li><li>MEMOA</li><li>CAMOB</li></ul>
+<ol><li>Open the <a href="index.html#overview">interactive folder</a>. Tap any file, for example PAPA. With five private files, the sample stays locked. Tap PAPA again to put it back. Try removing the database share too.</li>
+<li>Choose <strong>Reset</strong> and then <strong>Open sample</strong>. Change Office to 15. Choose <strong>Add entry</strong>, enter Room and Studio A, then choose <strong>Save sample</strong>.</li>
+<li>Close the sample and open it again to check the new values. Reset or reload to discard the exercise. This simulation skips the private sign-in steps and never reads a real file.</li></ol>
+<h3>Identify your version</h3>
+<table class="file-table"><thead><tr><th scope="col">Version</th><th scope="col">What to use</th></tr></thead><tbody>
+<tr><th scope="row">Standard K7</th><td>The public <a href="#download">Company Edition 0.50</a> supports one .dots file or six separate .dot files. Open the matching .vdb with your PIN, component order and symbols on the verified personal page.</td></tr>
+<tr><th scope="row">Six trial</th><td>A private evaluation for new records. It uses all six separate .dot files, the corresponding .vdb and a passphrase. It is unavailable in the public ZIP. Use only your company’s verified Six page and instructions.</td></tr>
+</tbody></table>
+<div class="notice">Keep each account and revision together by label. Store the private files separately from the company share. Mixing formats, accounts or revisions will fail. Do not rename an old file to replace a missing part.</div>
+<h3>After an edit</h3><p>Save all new files, test the set locally and send only the new .vdb through the approved private channel. Confirm its fingerprint separately. Keep the last working set until the company accepts the change. A backup of an older complete set may still open the older record.</p>
 </article><article id="download"><h2>Download K7</h2>
 <p>Company Edition 0.50 runs on a private company device. Anyone can download the application package. Company activation requires separate approval. If your company has already given you a personal page, go straight to <a href="#customer">First setup</a>.</p>
 <div class="topic-cta"><a class="btn blue" href="https://github.com/Vihargadhesariya/a-online-downloads/releases/download/v0.50/K7-050.zip"><svg class="i" aria-hidden="true"><use href="#download-icon"/></svg>Download K7-050.zip</a><a href="https://github.com/Vihargadhesariya/a-online-downloads/releases/tag/v0.50">View the GitHub release</a></div>
@@ -531,7 +566,7 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
 </article><article id="database"><h2>Database setup</h2>
 <p>A <code>.vdb</code> is one record’s share. The company database stores the links for your accounts. Choose one database for the site before creating the first account.</p>
 <h3>Use the built-in database</h3>
-<p>For a local trial, leave <code>database/V.DB</code> in the extracted K7 folder. The launcher uses SQLite, so this route needs no separate database server. Restrict the folder to the operator and the application account. Complete <a href="#company">activation</a>, then follow the <a href="#trial">local walkthrough</a>.</p>
+<p>In standard K7, keep the original <code>database/V.DB</code> template intact in the extracted folder. Never put account data directly into that template. The launcher uses SQLite, so this route needs no separate database server. Restrict the folder to the operator and the application account. Complete <a href="#company">activation</a>, then follow the <a href="#trial">local walkthrough</a>.</p>
 <h3>Use a database your company already runs</h3>
 <ol><li>Ask your database administrator for an isolated copy with fictional records. Back up your existing data before changing the setup.</li>
 <li>Choose the matching connection in the application guide. K7 lists SQLite, PostgreSQL and MySQL. Confirm driver compatibility and the required permissions on the copy first.</li>
@@ -540,7 +575,7 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
 <li>On the copy, register a fictional record, retrieve the share and accept an update. Check that the old revision cannot overwrite the new one. Confirm that a backup restores the latest accepted revision.</li></ol>
 <div class="notice">Choose either the local workflow or the external connection for a given account. Switching databases can leave registrations behind. Keep the original intact until your team has verified the new setup.</div>
 <h3>Backups and recovery</h3>
-<p>Keep restricted backups of the company database and activation files. The account holder keeps the matching private set separately. After a restore, compare the accepted revision with the holder’s copy before anyone saves an update.</p>
+<p>Keep restricted backups of the working company database, application state and activation files. The blank template is not a backup. The account holder keeps the matching private set separately. After a restore, compare the accepted revision with the holder’s copy before anyone saves an update.</p>
 </article>
 <article id="trial"><h2>Local walkthrough</h2>
 <p>This example is for an authorised operator with an activated K7 installation and the built-in SQLite database. Use the fictional account <code>cust-25</code>. For an existing web app, use <a href="#integration">App integration</a> instead.</p>
@@ -604,7 +639,7 @@ article .file-table{border-collapse:collapse;width:100%;text-align:left;line-hei
   const guide=all('article'), links=all('.topics a');
   function marker(){
     const filtered=guide.filter(a=>!a.hidden);
-    const current=(scrollY+innerHeight>=root.scrollHeight-4?filtered.at(-1):filtered.filter(a=>a.getBoundingClientRect().top<150).at(-1))||filtered[0];
+    const current=(scrollY+innerHeight>=root.scrollHeight-4?filtered.slice(-1)[0]:filtered.filter(a=>a.getBoundingClientRect().top<150).slice(-1)[0])||filtered[0];
     links.forEach(a=>{
       if(current&&a.hash==='#'+current.id)a.setAttribute('aria-current','location');
       else a.removeAttribute('aria-current');
