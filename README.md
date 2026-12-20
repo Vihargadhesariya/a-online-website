@@ -4,11 +4,21 @@
 
 Customers keep six private parts on their device. A company holds the matching database share. Use the guided examples to see how the two sides work together.
 
+[After installation](https://xn--yda.online/docs.html#handover) · [Lost or damaged files](https://xn--yda.online/docs.html#recovery) · [Privacy Policy](https://xn--yda.online/privacy.html) · [Terms and Conditions](https://xn--yda.online/terms.html)
+
 ## Where to start
 
 - **Customers** can [try an update](https://xn--yda.online/demo.html) with fictional data. Ask your company for a verified personal page to work with your own account.
 - **Company administrators** can [prepare a domain request](https://xn--yda.online/#start), [verify the download](https://xn--yda.online/docs.html#download) and [set up K7](https://xn--yda.online/docs.html#company).
 - **Developers** can [connect an existing website, app or CRM](https://xn--yda.online/docs.html#integration) and add the required credit below.
+
+## Which file goes to the customer?
+
+1. The company verifies the account and gives the customer one personal setup page such as `first.html`. Compare its fingerprint independently.
+2. The customer keeps the page, box number, PIN, mirror order, ten symbols and one `.dots` file or all six `.dot` parts private. Return only the matching `.vdb` and confirm its fingerprint separately.
+3. For a joint review, agree on the information to show. The customer opens the matching pair locally. For a change, the customer sends a new share. The company must verify approval and the previous revision before it accepts the update.
+
+**No private file reset.** Back up your private set separately from the share. If the last copy of a required part is lost, ā.online and your company cannot recreate it. A wrong PIN or a damaged file can block opening. It does not erase saved originals. A complete copy can still open offline.
 
 ## Required credit
 
@@ -22,4 +32,4 @@ Place it in the website footer or on an About or Credits screen accessible from 
 
 ## Preview the website
 
-Keep `index.html`, `docs.html` and `demo.html` together. Open `index.html` in a browser. No build step is required. The examples use fictional records. Never put customer files, installation approvals or private credentials in this repository.
+Keep `index.html`, `docs.html`, `demo.html`, `privacy.html` and `terms.html` together. Open `index.html` in a browser. No build step is required. The examples use fictional records. Never put customer files, installation approvals or private credentials in this repository.
