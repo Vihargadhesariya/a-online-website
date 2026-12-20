@@ -584,12 +584,12 @@ html:root mark{background:#ffda91;color:#261700;border-radius:2px}
  <div class="wrap layout">
   <aside>
    <p class="kicker">In this guide</p>
-   <div class="topics"><a href="#start"><span >Start here</span></a><a href="#workflows"><span>Choose a workflow</span></a><a href="#six"><span>Six-file demo</span></a><a href="#verify"><span>DNS verification</span></a><a href="#download"><span >Download K7</span></a><a href="#company"><span >Company setup</span></a><a href="#handover"><span>After installation</span></a><a href="#customer"><span >First setup</span></a><a href="#files"><span >File guide</span></a><a href="#updates"><span >Open and update</span></a><a href="#attachments"><span >Attachments and review</span></a><a href="#recovery"><span>Lost or damaged files</span></a><a href="#safety"><span >Privacy and limits</span></a><a href="#database"><span >Database setup</span></a><a href="#trial"><span >Local walkthrough</span></a><a href="#integration"><span >App integration</span></a><a href="#credit"><span>Required credit</span></a><a href="#help"><span >Troubleshooting</span></a></div>
+   <div class="topics"><a href="#start"><span >Start here</span></a><a href="#workflows"><span>Choose a workflow</span></a><a href="#six"><span>Six-file demo</span></a><a href="#verify"><span>DNS verification</span></a><a href="#download"><span >Download K7</span></a><a href="#company"><span >Company setup</span></a><a href="#handover"><span>After installation</span></a><a href="#customer"><span >First setup</span></a><a href="#files"><span >File guide</span></a><a href="#updates"><span >Open and update</span></a><a href="#attachments"><span >Attachments and review</span></a><a href="#recovery"><span>Lost or damaged files</span></a><a href="#safety"><span >Privacy and limits</span></a><a href="#database"><span >Database setup</span></a><a href="#trial"><span >Local walkthrough</span></a><a href="#integration"><span >App integration</span></a><a href="#login"><span>Login with ā.online</span></a><a href="#credit"><span>Required credit</span></a><a href="#help"><span >Troubleshooting</span></a></div>
    <div class="utility"><a href="demo.html"><svg class="i" aria-hidden="true"><use href="#play"/></svg><span >Try the demo</span></a>
    <button id="print"><svg class="i" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9V3h12v6m-12 8H3V9h18v8h-3M6 14h12v7H6z"/></svg><span >Print guide</span></button></div>
   </aside>
   <div class="articles">
-   <div class="compact-nav select"><select id="picker" aria-label="Choose a topic"><option value="">Choose a topic</option><option value="#start">Start here</option><option value="#workflows">Choose a workflow</option><option value="#six">Six-file demo</option><option value="#verify">DNS verification</option><option value="#download">Download K7</option><option value="#company">Company setup</option><option value="#handover">After installation</option><option value="#customer">First setup</option><option value="#files">File guide</option><option value="#updates">Open and update</option><option value="#attachments">Attachments and review</option><option value="#recovery">Lost or damaged files</option><option value="#safety">Privacy and limits</option><option value="#database">Database setup</option><option value="#trial">Local walkthrough</option><option value="#integration">App integration</option><option value="#credit">Required credit</option><option value="#help">Troubleshooting</option></select><svg class="i" aria-hidden="true"><use href="#down"/></svg></div>
+   <div class="compact-nav select"><select id="picker" aria-label="Choose a topic"><option value="">Choose a topic</option><option value="#start">Start here</option><option value="#workflows">Choose a workflow</option><option value="#six">Six-file demo</option><option value="#verify">DNS verification</option><option value="#download">Download K7</option><option value="#company">Company setup</option><option value="#handover">After installation</option><option value="#customer">First setup</option><option value="#files">File guide</option><option value="#updates">Open and update</option><option value="#attachments">Attachments and review</option><option value="#recovery">Lost or damaged files</option><option value="#safety">Privacy and limits</option><option value="#database">Database setup</option><option value="#trial">Local walkthrough</option><option value="#integration">App integration</option><option value="#login">Login with ā.online</option><option value="#credit">Required credit</option><option value="#help">Troubleshooting</option></select><svg class="i" aria-hidden="true"><use href="#down"/></svg></div>
    <p id="result-count" role="status" hidden></p>
    <div class="nothing" hidden><h2 >No matching topics</h2><p >Try a file extension such as .vdb or a shorter word.</p><button id="reset-filter"><span >Show all topics</span></button></div>
    <article id="start"><h2 >Start here</h2><p >Standard K7 Company Edition 0.50 pairs a private set of six parts with a database file held by your company. Both must belong to the same account and revision. You can keep the six parts together in one file.</p>
@@ -791,7 +791,7 @@ html:root mark{background:#ffda91;color:#261700;border-radius:2px}
 <pre>python start.py --export cust-25 returned.vdb</pre>
 <p>Give <code>returned.vdb</code> to the verified account holder through your approved channel. They can now use <strong>Open box</strong> with the matching private set.</p>
 <h3>4. Accept a later change</h3>
-<p>After the holder saves a new pair, accept only the updated share. Replace the fingerprint with the newly verified value and <code>PREVIOUS_REVISION</code> with the last accepted revision for this account.</p>
+<p>After the holder saves a new pair, accept only the updated share. Replace the fingerprint with the newly verified value and <code>PREVIOUS_REVISION</code> with the last accepted revision for this account. Keep all 32 lowercase hexadecimal characters, including leading zeroes.</p>
 <pre>python start.py --update cust-25 changed.vdb VERIFIED_SHA256 PREVIOUS_REVISION</pre>
 <p>Record the new revision. Confirm acceptance with the holder before they put the previous pair away. If the revision is stale, check which pair is current before retrying.</p>
 </article>
@@ -814,7 +814,25 @@ html:root mark{background:#ffda91;color:#261700;border-radius:2px}
 <li >Agree on retention and deletion rules for each type of record. Review who can read backups, exported files and logs before accepting company data.</li>
 </ul>
 <p ><a href="index.html#security">Review file sharing and security</a></p>
-</article><article id="credit" aria-labelledby="credit-heading">
+</article><article id="login"><h2>Login with ā.online</h2>
+<p><strong>Joint Access 0.51 · Separate private evaluation.</strong> Start on the verified company website or app. This public guide does not sign you in or collect files. The standard K7 0.50 download and the public sample exercise have different workflows.</p>
+<h3>Set up your box once</h3>
+<ol><li>Get a private invitation from your company. Verify the company address and the intended account through a separate channel.</li>
+<li>Choose <strong>First time? Set up your box</strong> on the approved page. Select the invitation and create a six-digit PIN. If migrating, use the requested original K7 files and original credentials locally.</li>
+<li>Save <code>vihar.box</code>. Select the saved copy to check it before registering. It contains the six encrypted parts. Keep the current copy and PIN private.</li></ol>
+<h3>Sign in or open a record</h3>
+<ol><li>Start the request in the company app. Choose the current box or all six matching 0.51 parts. Keep them available during the request.</li>
+<li>Choose <strong>Login with ā.online</strong> to sign in or <strong>Open record</strong> to view data. Check the action and compare the 16-character confirmation value with the operator. Never approve an unexpected request.</li>
+<li>Wait for the company to approve. Enter your PIN privately and select <strong>Approve once</strong>. For an app sign-in, use the return code only in the app you started from. It expires in 60 seconds. Signing in does not open a record.</li></ol>
+<h3>Make a change</h3>
+<p>Use <strong>Prepare update</strong> while the record is open. Save and verify the replacement box separately. Confirm a new request for the exact change. Keep both copies until the update succeeds. After acceptance the current service rejects the previous box. Select <strong>Clear &amp; lock</strong> when finished.</p>
+<h3>Wrong PIN or lost files</h3>
+<p>Three incorrect approved attempts lock the account for 48 hours. The next incorrect approved attempt after that pause locks it for six days. A further mistake after a final warning and confirmation by both parties permanently retires the record in the active installation. There is no reset. Stop if you are unsure.</p>
+<p>Keep a protected backup of the current box. A copied current file can be identical to the original. Retiring a box cannot erase prior 0.50 pairs, backups, screenshots or downloaded plaintext. Use fictional records during evaluation.</p>
+<h3>For developers</h3>
+<p>Use the private package’s <code>login_example.py</code> and keep the redemption secret on your own backend. Bind it to the requesting session and your configured application. Verify the one-use return code before issuing a session. Require separate permissions for each read and edit. <a href="https://github.com/Vihargadhesariya/a-online-test-project/blob/main/LOGIN.md">Read the integration notes</a>.</p>
+</article>
+<article id="credit" aria-labelledby="credit-heading">
 <h2 id="credit-heading">Required credit</h2>
 <p>If you integrate ā.online into a website, app or CRM, display the following credit with both links. Keep it visible on desktop and mobile.</p>
 <div class="creditSample"><a href="https://xn--yda.online/">ā.online</a> · Developed by <a href="https://github.com/Vihargadhesariya" rel="author">Vihar Gadhesariya</a></div>
