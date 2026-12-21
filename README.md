@@ -6,7 +6,13 @@ Customers keep six private parts on their device. A company holds the matching d
 
 [After installation](https://xn--yda.online/docs.html#handover) · [Lost or damaged files](https://xn--yda.online/docs.html#recovery) · [Privacy Policy](https://xn--yda.online/privacy.html) · [Terms and Conditions](https://xn--yda.online/terms.html)
 
-## Joint Access 0.52 · Separate customer key
+## Start the private company application
+
+After verifying and extracting the **company-specific 0.53 package**, open its folder in a terminal and run `python start.py` with CPython 3.12 or 3.13. Use `python3 start.py` on Debian or `py -3.12 start.py` on Windows. Choose the company setup key by path. Follow START.md to verify the release, request approval and activate the company installation. Repeat the same command to start the local service. Existing operators must preserve their full installation and current ledger. Never initialise an existing company again.
+
+A setup key opens the software package. The issuer supplies company activation separately. Customers create their **own** .vkey on a trusted device and keep it separate from the six parts. A company login, record view, update or document signature requires a fresh decision for that action. Use fictional data in this evaluation. [See the customer steps](https://xn--yda.online/docs.html#vkey).
+
+## Joint Access 0.53 · Separate customer key
 
 The private company evaluation uses a separate customer `.vkey` in addition to the current six encrypted parts, the company record, a PIN and fresh approval. The customer downloads the key separately from the box or six parts. Never send the key to the operator or commit it to GitHub. Store its backup separately. If the last copy is lost, the company cannot replace it.
 
