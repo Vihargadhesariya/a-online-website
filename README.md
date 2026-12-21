@@ -6,6 +6,14 @@ Customers keep six private parts on their device. A company holds the matching d
 
 [After installation](https://xn--yda.online/docs.html#handover) · [Lost or damaged files](https://xn--yda.online/docs.html#recovery) · [Privacy Policy](https://xn--yda.online/privacy.html) · [Terms and Conditions](https://xn--yda.online/terms.html)
 
+## Joint Access 0.52 · Separate customer key
+
+The private company evaluation uses a separate customer `.vkey` in addition to the current six encrypted parts, the company record, a PIN and fresh approval. The customer downloads the key separately from the box or six parts. Never send the key to the operator or commit it to GitHub. Store its backup separately. If the last copy is lost, the company cannot replace it.
+
+[Customer key guide](https://xn--yda.online/docs.html#vkey) · [Try the two downloads with fictional data](https://vihargadhesariya.github.io/a-online-test-project/#customers)
+
+The public K7 0.50 release retains its original behaviour. The following setup instructions apply to that edition.
+
 ## Where to start
 
 - **Customers** can [try an update](https://xn--yda.online/demo.html) with fictional data. Ask your company for a verified personal page to work with your own account.
